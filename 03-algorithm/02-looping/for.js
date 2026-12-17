@@ -12,6 +12,6 @@
 
 const listAngka = [10,20,30,40,50];
 
-for (let i = 0; i < listAngka.length; i++) {
-  console.log(`Angka ke-${i} adalah ${listAngka[i]}`);
+for (let l = 1; l < listAngka.length; l++) { //i = i + 1
+  console.log(`Angka ke-${l} adalah ${listAngka[l]}`);
 }

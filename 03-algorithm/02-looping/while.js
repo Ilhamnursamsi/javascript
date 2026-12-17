@@ -13,6 +13,6 @@
 let nyawa = 8;
 	while (nyawa >= 0) {
 	console.log (`Sisa nyawa nya adalah ${nyawa}`);
-	nyawa = nyawa - 1;
+	nyawa = nyawa - 3; //nyawa--
 	}
-console.log("game over");
+console.log("game over"); 

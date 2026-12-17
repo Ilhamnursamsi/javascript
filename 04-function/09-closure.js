@@ -1,6 +1,6 @@
 /*
  * MATERI: Closure (Tas Ransel Ingatan Function)
- * ---------------------------------------------
+ * ------------------------------------`1---------
  * Analogi: Ketika fungsi luar (`buatSapaan`) sudah selesai berjalan dan "tutup kantor",
  * fungsi di dalamnya keluar sambil membawa "tas ransel" berisi variabel dari kantor tadi (`kata`).
  *
