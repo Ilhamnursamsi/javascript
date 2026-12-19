@@ -20,7 +20,7 @@ function buatDompet(saldoAwal) {
   return {
     cekSaldo: function() {
       return `Saldo saat ini: Rp${saldo}`;
-    },i
+    },
     nabung: function(jumlah) {
       if (jumlah > 0) {
         saldo += jumlah;
